@@ -1,0 +1,10 @@
+{
+  "description": "Explore G.A. Okumu & Co. Advocates’ legal services, meet its professionals and find clear guidance on how to make a confidential enquiry.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
